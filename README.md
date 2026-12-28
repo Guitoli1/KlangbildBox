@@ -10,7 +10,7 @@ gebaut mit [JUCE](https://juce.com).
 
 | Bereich | Regler | Was passiert |
 |---|---|---|
-| **Kanal A / B** | Laden, Leeren, Pegel | je eine IR (WAV, AIFF, FLAC – auch per Drag & Drop). Ohne IR wird das Signal durchgereicht |
+| **Kanal A / B** | Laden, Leeren, Pegel | je eine IR (WAV, AIFF, FLAC – auch per Drag & Drop). *Laden* öffnet deine Sammlung als Liste und Klangkarte; **Passt zum Amp** stellt die IRs nach vorn, die zu deinem zuletzt in Duo, Kompass oder Kanalzug geladenen Amp passen. Ohne IR wird das Signal durchgereicht |
 | **Mischung** | A/B, Modus, Phase B, Ausrichten | **Mix**: stufenlos überblenden. **Stereo**: linker Eingang → IR A, rechter → IR B (passt direkt zum Stereo-Modus von Klangbild Duo), der A/B-Regler wirkt als Balance. **Ausrichten (AUTO)** sucht per Kreuzkorrelation die beste zeitliche Lage (bis 3 ms) und die richtige Polarität von B – keine Auslöschungen beim Mischen. **Phase B** dreht B zusätzlich von Hand |
 | **Filter** | Low Cut, High Cut | 12 dB/Okt. (Standard 70 Hz / 9 kHz) – nimmt Rumpeln und Kratzen weg |
 | **Ausgang** | Ausgang | Gesamtpegel, VU-Meter (0 VU = −18 dBFS) |

@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.22)
 
-project(KlangbildBox VERSION 1.1.0)
+project(KlangbildBox VERSION 1.2.0)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -48,6 +48,7 @@ juce_add_binary_data(BoxAssets SOURCES
 target_sources(KlangbildBox PRIVATE
     Source/PluginProcessor.cpp
     Source/PluginEditor.cpp
+    Source/Collection.cpp
     Source/VintageUI.cpp)
 
 target_include_directories(KlangbildBox PRIVATE Source)
